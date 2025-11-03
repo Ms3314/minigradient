@@ -1,2 +1,2 @@
 # minigradient
-A mini gradient algorith build from sratch
+A mini gradient algorithm build from sratch
